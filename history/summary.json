@@ -106,17 +106,17 @@
     "url": "https://ziyuan.baidu.com",
     "icon": "https://icons.duckduckgo.com/ip3/ziyuan.baidu.com.ico",
     "slug": "zy",
-    "status": "down",
-    "uptime": "99.93%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.95%",
-    "time": 5186,
-    "timeDay": 7870,
-    "timeWeek": 6763,
-    "timeMonth": 6088,
-    "timeYear": 5302,
+    "status": "up",
+    "uptime": "99.92%",
+    "uptimeDay": "79.17%",
+    "uptimeWeek": "97.02%",
+    "uptimeMonth": "99.32%",
+    "uptimeYear": "99.89%",
+    "time": 5184,
+    "timeDay": 5876,
+    "timeWeek": 6403,
+    "timeMonth": 6017,
+    "timeYear": 5298,
     "dailyMinutesDown": {
       "2026-01-08": 20,
       "2026-03-20": 37,
@@ -124,7 +124,7 @@
       "2026-08-02": 46,
       "2026-08-16": 23,
       "2026-08-18": 33,
-      "2026-12-29": 0
+      "2026-12-29": 300
     }
   }
 ]
